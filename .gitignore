@@ -1,0 +1,18 @@
+# Environment
+.env
+
+# Go
+backend/server
+bot/bot
+
+# Node
+extension/node_modules/
+extension/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
