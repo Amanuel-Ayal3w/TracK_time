@@ -6,7 +6,7 @@
   "permissions": ["tabs", "alarms", "storage"],
   "host_permissions": ["http://localhost/*"],
   "background": {
-    "service_worker": "background.js",
+    "service_worker": "dist/background.js",
     "type": "module"
   },
   "action": {
